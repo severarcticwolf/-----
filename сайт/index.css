@@ -1,0 +1,17 @@
+.zagolovok {
+    color: rgb(113, 247, 202);
+    font-size: 50px;
+    transform: rotate(2deg);
+}
+
+.zagolovok2 {
+    color:pink
+}
+
+span {
+    color:rgba(196, 252, 113, 0.705) !important;
+}
+
+* {
+    font-size: 10px;
+}
